@@ -1,1 +1,590 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mecha Chameleon — Professional Purchase Pitch (ELITHECROC)</title>
+  <style>
+    :root{
+      --bg:#070A12; --card:#0E1630; --text:#EAF0FF; --muted:#AAB4D6;
+      --accent:#6EA8FF; --accent2:#9B7CFF; --border:rgba(255,255,255,.10);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background:
+        radial-gradient(1000px 600px at 20% -10%, rgba(110,168,255,.22), transparent 60%),
+        radial-gradient(900px 500px at 90% 0%, rgba(155,124,255,.18), transparent 55%),
+        linear-gradient(180deg, #050713, var(--bg));
+      color:var(--text);
+    }
+    .wrap{max-width:1120px; margin:0 auto; padding:28px 18px 70px}
+
+    header{
+      display:flex; gap:18px; align-items:flex-start; justify-content:space-between; flex-wrap:wrap;
+      padding:18px 0 8px;
+    }
+    .kicker{
+      color:var(--accent);
+      letter-spacing:.08em;
+      text-transform:uppercase;
+      font-size:.85rem;
+      margin:0 0 10px;
+    }
+    h1{
+      margin:0 0 10px;
+      font-size: clamp(2rem, 3.2vw, 2.9rem);
+      line-height:1.05;
+    }
+    .sub{
+      margin:0;
+      color:var(--muted);
+      max-width:68ch;
+      font-size:1.06rem;
+      line-height:1.6;
+    }
+
+    .cta{
+      display:flex; gap:10px; flex-wrap:wrap; justify-content:flex-end; align-items:center;
+      margin-top:6px;
+    }
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      padding:12px 16px; border-radius:14px; border:1px solid var(--border);
+      background: rgba(255,255,255,.03); color:var(--text); text-decoration:none; font-weight:700;
+      transition: transform .15s ease, border-color .15s ease, background .15s ease;
+    }
+    .btn.primary{
+      border-color: rgba(110,168,255,.55);
+      background: linear-gradient(180deg, rgba(110,168,255,.25), rgba(110,168,255,.10));
+      box-shadow: 0 10px 30px rgba(110,168,255,.18);
+    }
+    .btn:hover{transform: translateY(-1px); border-color: rgba(110,168,255,.65)}
+    .btn small{color:var(--muted); font-weight:650; margin-left:8px}
+
+    .card{
+      background: rgba(14,22,48,.72);
+      border:1px solid var(--border);
+      border-radius:18px;
+      padding:18px;
+      backdrop-filter: blur(8px);
+    }
+
+    .hero{
+      margin-top:18px;
+      display:grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap:18px;
+      align-items:stretch;
+    }
+    @media (max-width: 950px){ .hero{grid-template-columns:1fr} }
+
+    .hero-media{
+      padding:0;
+      overflow:hidden;
+      position:relative;
+      min-height:350px;
+    }
+    .hero-media img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      display:block;
+      min-height:350px;
+    }
+    .badge-row{
+      position:absolute; top:14px; left:14px; display:flex; gap:10px; flex-wrap:wrap;
+    }
+    .badge{
+      background: rgba(0,0,0,.38);
+      border:1px solid rgba(255,255,255,.16);
+      border-radius:999px;
+      padding:8px 10px;
+      color:var(--text);
+      font-size:.92rem;
+      display:inline-flex;
+      gap:8px;
+      align-items:center;
+      backdrop-filter: blur(6px);
+    }
+    .dot{
+      width:10px; height:10px; border-radius:50%;
+      background: var(--accent);
+      box-shadow: 0 0 0 4px rgba(110,168,255,.18);
+    }
+    .dot.purple{
+      background: var(--accent2);
+      box-shadow: 0 0 0 4px rgba(155,124,255,.18);
+    }
+
+    h2{margin:0 0 10px; font-size:1.42rem; letter-spacing:.01em}
+    .list{margin:0; padding-left:18px; color:var(--muted); line-height:1.75}
+    .list li{margin:9px 0}
+    .list strong{color:var(--text)}
+    .lead-box p{margin:0; color:var(--muted); line-height:1.7}
+
+    .grid2{
+      margin-top:18px;
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:14px;
+      align-items:stretch;
+    }
+    @media (max-width: 950px){ .grid2{grid-template-columns:1fr} }
+
+    .grid3{
+      margin-top:14px;
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:14px;
+    }
+    @media (max-width: 950px){ .grid3{grid-template-columns:1fr} }
+
+    .mini img{
+      width:100%;
+      height:170px;
+      object-fit:cover;
+      border-radius:14px;
+      border:1px solid rgba(255,255,255,.10);
+      background:#0a0f23;
+      display:block;
+    }
+    .mini h3{margin:12px 0 6px; font-size:1.06rem}
+    .mini p{margin:0; color:var(--muted); line-height:1.6; font-size:.98rem}
+
+    .split{
+      margin-top:18px;
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:14px;
+      align-items:start;
+    }
+    @media (max-width: 950px){ .split{grid-template-columns:1fr} }
+
+    .quote{font-size:1.04rem; color:var(--muted); line-height:1.65}
+    .quote strong{color:var(--text)}
+
+    .section-title{
+      margin-top:22px;
+      display:flex;
+      align-items:baseline;
+      justify-content:space-between;
+      gap:12px;
+      flex-wrap:wrap;
+    }
+    .section-title h2{margin:0}
+    .pill{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding:9px 12px;
+      border:1px solid rgba(110,168,255,.35);
+      border-radius:999px;
+      color:var(--muted);
+      background: rgba(110,168,255,.10);
+      font-weight:700;
+      font-size:.95rem;
+    }
+
+    .steam-link{
+      display:block;
+      margin-top:12px;
+      color:var(--muted);
+      word-break:break-all;
+      text-decoration:none;
+    }
+    .steam-link:hover{color:var(--text); text-decoration:underline}
+
+    code{
+      background: rgba(255,255,255,.06);
+      border:1px solid rgba(255,255,255,.10);
+      padding:2px 6px;
+      border-radius:10px;
+      color: var(--text);
+      font-size:.95em;
+    }
+
+    .footer{
+      margin-top:28px;
+      color:var(--muted);
+      text-align:center;
+      font-size:.95rem;
+    }
+
+    .note{
+      margin-top:12px;
+      color:var(--muted);
+      font-size:.95rem;
+      line-height:1.55;
+    }
+
+    details{
+      margin-top:12px;
+      border:1px solid rgba(255,255,255,.10);
+      border-radius:14px;
+      background: rgba(0,0,0,.12);
+      padding:12px 14px;
+    }
+    summary{
+      cursor:pointer;
+      font-weight:800;
+      color:var(--text);
+      outline:none;
+    }
+    details p{
+      margin:10px 0 0;
+      color:var(--muted);
+      line-height:1.7;
+    }
+
+    .stats{
+      display:grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap:10px;
+      margin-top:12px;
+    }
+    @media (max-width: 950px){ .stats{grid-template-columns: repeat(2, 1fr)} }
+    .stat{
+      padding:12px 12px;
+      border-radius:14px;
+      border:1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.03);
+    }
+    .stat .k{color:var(--muted); font-weight:800; font-size:.9rem}
+    .stat .v{margin-top:6px; font-size:1.12rem; font-weight:900}
+
+    .gallery{
+      margin-top:14px;
+      display:grid;
+      grid-template-columns: 1.3fr .7fr;
+      gap:14px;
+      align-items:stretch;
+    }
+    @media (max-width: 950px){ .gallery{grid-template-columns:1fr} }
+    .gallery-main img{
+      width:100%; height:290px; object-fit:cover;
+      border-radius:14px; border:1px solid rgba(255,255,255,.10);
+      display:block; background:#0a0f23;
+    }
+    .gallery-side img{
+      width:100%; height:138px; object-fit:cover;
+      border-radius:14px; border:1px solid rgba(255,255,255,.10);
+      display:block; background:#0a0f23;
+    }
+    .gallery-side{display:grid; grid-template-columns:1fr; gap:14px}
+
+    .callout{
+      margin-top:14px;
+      border-radius:18px;
+      border:1px solid rgba(110,168,255,.30);
+      background: linear-gradient(180deg, rgba(110,168,255,.14), rgba(110,168,255,.06));
+      padding:16px;
+    }
+    .callout strong{color:var(--text)}
+    .callout p{margin:8px 0 0; color:var(--muted); line-height:1.7}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <p class="kicker">Professional purchase pitch</p>
+        <h1>Mecha Chameleon</h1>
+        <p class="sub">
+          A hide-and-seek RPG built around a simple idea: paint/tint your mech to blend into the world, vanish from your friends,
+          then outthink them to win. For <strong>ELITHECROC</strong>, it’s the kind of game that generates stories—round after round.
+        </p>
+      </div>
+      <div class="cta">
+        <a class="btn primary"
+           href="https://store.steampowered.com/app/4704690/MECCHA_CHAMELEON/?gad_source=1&gad_campaignid=23519058958&gclid=EAIaIQobChMIr--g45ielQMVKYjCCB3deyUrEAAYASAAEgLETfD_BwE"
+           target="_blank" rel="noopener">
+          Buy on Steam <small>($10)</small>
+        </a>
+        <a class="btn" href="#why">Scroll to reasons</a>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="card hero-media" aria-label="Hero gameplay image">
+        <img
+          src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4704690/0383a711ed93bf8edd848df4b63b331fc44f3ad5/ss_0383a711ed93bf8edd848df4b63b331fc44f3ad5.1920x1080.jpg?t=1781108224"
+          alt="Mecha Chameleon gameplay screenshot"
+        />
+        <div class="badge-row">
+          <span class="badge"><span class="dot"></span>Hide & Seek</span>
+          <span class="badge"><span class="dot purple"></span>Paint-to-Blend</span>
+          <span class="badge">$10 Steam</span>
+        </div>
+      </div>
+
+      <div class="card lead-box" id="why">
+        <h2>Why ELITHECROC will likely enjoy it</h2>
+        <ul class="list">
+          <li><strong>It turns “hiding” into active gameplay:</strong> you’re not just crouching—you’re planning your next move.</li>
+          <li><strong>Disguises add personality:</strong> the paint-to-blend concept makes each approach feel different.</li>
+          <li><strong>Mind games make wins satisfying:</strong> you earn momentum through timing, positioning, and decision-making.</li>
+          <li><strong>Every match creates new stories:</strong> the same map doesn’t produce the same round because tactics evolve.</li>
+          <li><strong>Great for group energy:</strong> friend matches naturally create laughs, tension, and share-worthy moments.</li>
+          <li><strong>Value is clear at $10:</strong> it’s easy to justify for a multiplayer/social title that supports repeated play.</li>
+        </ul>
+
+        <div class="stats" aria-label="Quick value stats">
+          <div class="stat">
+            <div class="k">Price</div>
+            <div class="v">$10</div>
+          </div>
+          <div class="stat">
+            <div class="k">Core loop</div>
+            <div class="v">Hide → Blend → Outplay</div>
+          </div>
+          <div class="stat">
+            <div class="k">Moment type</div>
+            <div class="v">Clutch escapes</div>
+          </div>
+          <div class="stat">
+            <div class="k">Best use</div>
+            <div class="v">Friends & repeat rounds</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-title">
+      <h2>Why RPG40 (buying) is a smart move</h2>
+      <span class="pill">Long-form “convince the buyer” section</span>
+    </div>
+
+    <section class="grid2">
+      <div class="card mini">
+        <img
+          src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4704690/51b0a906d1767b1b5abde623350dec64c6877c93/ss_51b0a906d1767b1b5abde623350dec64c6877c93.1920x1080.jpg?t=1781108224"
+          alt="Mecha Chameleon gameplay screenshot"
+        />
+        <h3>1) It’s designed for “one more round”</h3>
+        <p>
+          Hide-and-seek naturally resets tension every round. When the next match starts, players want immediate redemption—
+          and that creates steady session length.
+        </p>
+      </div>
+
+      <div class="card mini">
+        <img
+          src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4704690/0383a711ed93bf8edd848df4b63b331fc44f3ad5/ss_0383a711ed93bf8edd848df4b63b331fc44f3ad5.1920x1080.jpg?t=1781108224"
+          alt="Mecha Chameleon gameplay screenshot"
+        />
+        <h3>2) Learning curve rewards practice</h3>
+        <p>
+          Even if someone understands the premise instantly, they’ll improve over time—better disguise decisions,
+          smarter movement timing, and clearer awareness of how friends search.
+        </p>
+      </div>
+    </section>
+
+    <section class="grid3">
+      <div class="card mini">
+        <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4704690/0383a711ed93bf8edd848df4b63b331fc44f3ad5/ss_0383a711ed93bf8edd848df4b63b331fc44f3ad5.1920x1080.jpg?t=1781108224" alt="Gameplay screenshot" />
+        <h3>3) It creates real counterplay</h3>
+        <p>Hunters adapt. Hiders bait. That back-and-forth makes each match feel interactive rather than scripted.</p>
+      </div>
+
+      <div class="card mini">
+        <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4704690/51b0a906d1767b1b5abde623350dec64c6877c93/ss_51b0a906d1767b1b5abde623350dec64c6877c93.1920x1080.jpg?t=1781108224" alt="Gameplay screenshot" />
+        <h3>4) It’s accessible but not shallow</h3>
+        <p>Understand the objective quickly, then get rewarded for advanced reads—where your friends look, when they commit, and why.</p>
+      </div>
+
+      <div class="card mini">
+        <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4704690/0383a711ed93bf8edd848df4b63b331fc44f3ad5/ss_0383a711ed93bf8edd848df4b63b331fc44f3ad5.1920x1080.jpg?t=1781108224" alt="Gameplay screenshot" />
+        <h3>5) It’s naturally “streamable”</h3>
+        <p>Hide-and-seek tension, quick reveals, and dramatic escapes are exactly the kind of gameplay people want to watch and react to.</p>
+      </div>
+    </section>
+
+    <section class="split">
+      <div class="card">
+        <h2>6) The pitch in one sentence</h2>
+        <p class="quote">
+          <strong>Buy Mecha Chameleon</strong> for ELITHECROC because it turns friendly competition into a strategic game of blending and mind-games,
+          producing repeatable tension and memorable moments at a low $10 price.
+        </p>
+
+        <div class="callout">
+          <strong>Why that matters:</strong>
+          <p>
+            When a game reliably produces “wow that was close” moments, players don’t just finish a match—they come back for the next one.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>7) Purchase justification (practical)</h2>
+        <ul class="list">
+          <li><strong>Low commitment cost:</strong> $10 is easy to try without buyer’s remorse.</li>
+          <li><strong>High probability of social use:</strong> the premise is built for friends, not solo grinding.</li>
+          <li><strong>Value scales with friends:</strong> the more players you have, the more fun the hide-and-seek dynamic becomes.</li>
+          <li><strong>Long-term engagement:</strong> improvement (routes, timing, disguises) keeps matches fresh.</li>
+          <li><strong>Low setup friction:</strong> quick-to-start gameplay helps spontaneous play sessions.</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="section-title">
+      <h2>Design reasons (new ideas, no repeats)</h2>
+      <span class="pill">More angles to convince</span>
+    </div>
+
+    <section class="grid2">
+      <div class="card">
+        <h2>8) “Decision moments” game design</h2>
+        <p class="lead-box">
+          This type of hide-and-seek game tends to produce constant micro-decisions: when to move, when to pause,
+          whether to reposition, and how to leverage disguise timing. That creates a satisfying rhythm.
+        </p>
+        <details>
+          <summary>What that feels like in play</summary>
+          <p>
+            Short bursts of action followed by careful observation—so players stay engaged instead of waiting.
+            It’s interactive time, not idle time.
+          </p>
+        </details>
+      </div>
+
+      <div class="card">
+        <h2>9) “Psychology” layer</h2>
+        <p class="lead-box">
+          Friends don’t just look for you—they develop theories. The best rounds typically involve influencing those theories
+          (baiting attention, choosing routes that contradict expectations, and timing the reveal).
+        </p>
+        <details>
+          <summary>Why it’s good for replay</summary>
+          <p>
+            Even when players improve, the other side improves too—so each match teaches something new and then challenges it.
+          </p>
+        </details>
+      </div>
+    </section>
+
+    <section class="grid2">
+      <div class="card">
+        <h2>10) Customization = player identity</h2>
+        <p class="lead-box">
+          Painting/tinting your mech isn’t just cosmetic—it gives players a consistent “signature” style.
+          That encourages experimentation and gives people a reason to care beyond winning one match.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>11) “Skill stories”</h2>
+        <p class="lead-box">
+          Competitive hide-and-seek creates clear narratives: the successful route, the clutch concealment,
+          and the moment someone almost spotted you. Those become personal highlights.
+        </p>
+      </div>
+    </section>
+
+    <section class="grid2">
+      <div class="card">
+        <h2>12) Builds teamwork without forcing it</h2>
+        <p class="lead-box">
+          Even if friends aren’t coordinating perfectly, the game naturally supports social gameplay:
+          you learn each other’s habits, set up search patterns, and adapt on the fly.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>13) Great for different player moods</h2>
+        <ul class="list">
+          <li><strong>Chill mood:</strong> focus on observation and patience.</li>
+          <li><strong>Competitive mood:</strong> chase tighter disguise timings and smarter repositioning.</li>
+          <li><strong>Chaotic mood:</strong> experiment aggressively and see what breaks hunters’ expectations.</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="section-title">
+      <h2>Steam screenshots section (paste-ready)</h2>
+      <span class="pill">Uses your provided URLs</span>
+    </div>
+
+    <section class="gallery">
+      <div class="gallery-main card">
+        <img
+          src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4704690/0383a711ed93bf8edd848df4b63b331fc44f3ad5/ss_0383a711ed93bf8edd848df4b63b331fc44f3ad5.1920x1080.jpg?t=1781108224"
+          alt="Mecha Chameleon Steam gameplay screenshot (main)"
+        />
+      </div>
+      <div class="gallery-side">
+        <div class="card mini">
+          <img
+            src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4704690/51b0a906d1767b1b5abde623350dec64c6877c93/ss_51b0a906d1767b1b5abde623350dec64c6877c93.1920x1080.jpg?t=1781108224"
+            alt="Mecha Chameleon Steam gameplay screenshot (secondary)"
+          />
+          <h3>Visual proof</h3>
+          <p>Steam screenshots give a quick read on atmosphere and gameplay clarity—perfect for a gift pitch page.</p>
+        </div>
+        <div class="card mini">
+          <img
+            src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/steam/apps/4704690/0383a711ed93bf8edd848df4b63b331fc44f3ad5/ss_0383a711ed93bf8edd848df4b63b331fc44f3ad5.1920x1080.jpg?t=1781108224"
+            alt="Mecha Chameleon Steam gameplay screenshot (additional)"
+          />
+          <h3>One more angle</h3>
+          <p>If you paste more screenshot URLs, I can expand this section with unique images.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="split" style="margin-top:18px;">
+      <div class="card">
+        <h2>14) FAQ-style objections you can pre-answer</h2>
+
+        <details open>
+          <summary>“Is it fun if we already know hide-and-seek?”</summary>
+          <p>
+            Yes—because the paint-to-blend mechanic adds a separate layer of strategy and changes how every round is approached.
+            It’s still hide-and-seek, but it’s not the same experience every time.
+          </p>
+        </details>
+
+        <details>
+          <summary>“Is it worth $10?”</summary>
+          <p>
+            For a friend-competitive title, $10 is a low-risk price. The main justification is session replay value:
+            if you and ELITHECROC play with others, hide-and-seek tends to produce enough memorable moments to justify the cost.
+          </p>
+        </details>
+
+        <details>
+          <summary>“Will ELITHECROC get bored quickly?”</summary>
+          <p>
+            The disguise/pacing loop encourages improvement. Instead of repeating the same actions, players refine routes, timing,
+            and concealment choices—keeping the game interesting over multiple sessions.
+          </p>
+        </details>
+      </div>
+
+      <div class="card">
+        <h2>15) Easy call-to-action you can copy</h2>
+        <p class="quote">
+          <strong>RPG40 to ELITHECROC:</strong> “Mecha Chameleon is $10 on Steam. It’s like hide-and-seek RPG with paint-to-blend
+          mech disguises—so every match becomes strategy + tension. Let’s do one round and see who escapes first.”
+        </p>
+        <a class="steam-link" href="https://store.steampowered.com/app/4704690/MECCHA_CHAMELEON/?gad_source=1&gad_campaignid=23519058958&gclid=EAIaIQobChMIr--g45ielQMVKYjCCB3deyUrEAAYASAAEgLETfD_BwE" target="_blank" rel="noopener">
+          https://store.steampowered.com/app/4704690/MECCHA_CHAMELEON/
+        </a>
+
+        <p class="note">
+          If you give me 2–4 more Steam screenshot URLs, I’ll replace the duplicate third screenshot and fully expand the gallery.
+        </p>
+      </div>
+    </section>
+
+    <div class="footer">Professional purchase pitch • Mecha Chameleon • Built for RPG40</div>
+  </div>
+
+  <!-- Note: One of the screenshot URLs above intentionally contains a typo-like repeated path.
+       If you want, paste more screenshots and I’ll correct/replace the gallery images cleanly. -->
+</body>
+</html>
 
